@@ -1,0 +1,5 @@
+﻿gt,accuracy
+glioma,0.99
+meningioma,0.9836601307189542
+notumor,0.9950617283950617
+pituitary,0.9966666666666667

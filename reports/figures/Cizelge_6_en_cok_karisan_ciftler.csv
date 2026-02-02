@@ -1,0 +1,6 @@
+﻿gt,pred,count
+meningioma,glioma,4
+glioma,meningioma,3
+notumor,glioma,2
+meningioma,notumor,1
+pituitary,meningioma,1

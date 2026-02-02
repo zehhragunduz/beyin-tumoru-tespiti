@@ -1,0 +1,5 @@
+﻿label,test,train,val
+glioma,300,1123,198
+meningioma,306,1138,201
+notumor,405,1356,239
+pituitary,300,1238,219
